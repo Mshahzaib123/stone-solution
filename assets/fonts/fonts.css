@@ -1,0 +1,50 @@
+@font-face {
+    font-family: 'Syne-Bold';
+    src: url('../fonts/Syne-Bold.eot');
+    src: url('../fonts/Syne-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Syne-Bold.woff2') format('woff2'),
+        url('../fonts/Syne-Bold.woff') format('woff'),
+        url('../fonts/Syne-Bold.ttf') format('truetype'),
+        url('../fonts/Syne-Bold.svg#Syne-Bold') format('svg');
+}
+
+@font-face {
+    font-family: 'Syne-Medium';
+    src: url('../fonts/Syne-Medium.eot');
+    src: url('../fonts/Syne-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Syne-Medium.woff2') format('woff2'),
+        url('../fonts/Syne-Medium.woff') format('woff'),
+        url('../fonts/Syne-Medium.ttf') format('truetype'),
+        url('../fonts/Syne-Medium.svg#Syne-Medium') format('svg');
+}
+
+@font-face {
+    font-family: 'Syne-SemiBold';
+    src: url('../fonts/Syne-SemiBold.eot');
+    src: url('../fonts/Syne-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Syne-SemiBold.woff2') format('woff2'),
+        url('../fonts/Syne-SemiBold.woff') format('woff'),
+        url('../fonts/Syne-SemiBold.ttf') format('truetype'),
+        url('../fonts/Syne-SemiBold.svg#Syne-SemiBold') format('svg');
+}
+
+@font-face {
+    font-family: 'Syne-Regular';
+    src: url('../fonts/Syne-Regular.eot');
+    src: url('../fonts/Syne-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Syne-Regular.woff2') format('woff2'),
+        url('../fonts/Syne-Regular.woff') format('woff'),
+        url('../fonts/Syne-Regular.ttf') format('truetype'),
+        url('../fonts/Syne-Regular.svg#Syne-Regular') format('svg');
+}
+
+@font-face {
+    font-family: 'Syne-ExtraBold';
+    src: url('../fonts/Syne-ExtraBold.eot');
+    src: url('../fonts/Syne-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/Syne-ExtraBold.woff2') format('woff2'),
+        url('../fonts/Syne-ExtraBold.woff') format('woff'),
+        url('../fonts/Syne-ExtraBold.ttf') format('truetype'),
+        url('../fonts/Syne-ExtraBold.svg#Syne-ExtraBold') format('svg');
+}
+

@@ -1,0 +1,113 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/libs/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/libs/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/libs/remixicon/fonts/remixicon.css">
+    <link rel="stylesheet" href="assets/libs/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+   
+    
+    <!--==================================
+         pop-up start Here
+    ===================================-->
+        <section class="pop-up">
+            <div class="container">
+                <div class="row row-custom">
+                    <div class="swiper-otr col-lg-6">
+                        <div class="swiper mySwiper" id="swiper-pop-up">
+                            <div class="swiper-wrapper">
+                              <div class="swiper-slide">
+                                <img class=" img-fluid" src="assets/img/Artwork Images1.png" alt="img">
+                              </div>
+                              <div class="swiper-slide">
+                                <img class="img-fluid" src="assets/img/Artwork Images2.png" alt="img">
+                              </div>
+                              <div class="swiper-slide">
+                                <img class="img-fluid" src="assets/img/Artwork Images3.png" alt="img">
+                              </div>
+                              <div class="swiper-slide">
+                                <img class="img-fluid" src="assets/img/Artwork Images4.png" alt="img">
+                              </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                    <div class="content col-lg-6">
+                        <div class="content-innr">
+                            <div class="content-div">
+                                <h2 class="heading-H2">Black Water</h2>
+                            <ul class="ul-content">
+                                <li class="content1">
+                                    <p class="heading-M txt1" >Form •</p>
+                                    <p class="heading-M txt2">Slab</p>
+                                </li>
+                                <li class="content1">
+                                    <p class="heading-M txt1" >Application Area •</p>
+                                    <p class="heading-M txt2">Floor</p>
+                                </li>
+                                <li class="content1">
+                                    <p class="heading-M txt1" >Color •</p>
+                                    <p class="heading-M txt2">White</p>
+                                </li>
+                                <li class="content1">
+                                    <p class="heading-M txt1" >Marble Type •</p>
+                                    <p class="heading-M txt2">Indian Marble</p>
+                                </li>
+                                <li class="content1">
+                                    <p class="heading-M txt1" >Thickness •</p>
+                                    <p class="heading-M txt2">16-19 mm</p>
+                                </li>
+                            </ul>
+                            </div>
+                            <div class="action-otr">
+                                <a class="action-innr heading-M" href="#">
+                                    Get a Free Quote
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!--==================================
+          pop-up end Here
+    ===================================-->
+
+
+
+
+    <script src="assets/libs/jquery/dist/jquery.min.js"></script>
+    <script src="assets/libs/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/libs/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    <script src="assets/js/app.js"></script>
+
+
+
+    <script>
+        var swiper = new Swiper("#swiper-pop-up", {
+          effect: "cube",
+          grabCursor: true,
+          autoplay:false,
+          cubeEffect: {
+            shadow: false,
+            loop:true,
+            shadowOffset: 10,
+            shadowScale: 0.94,
+          },
+            pagination: {
+                el: '.swiper-pagination',
+                type: 'bullets',
+                clickable: 'true',
+            },
+        });
+      </script>
+</body>
+</html>
